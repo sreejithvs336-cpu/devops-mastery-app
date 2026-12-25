@@ -15,3 +15,16 @@ def test_health():
 
     assert response.status_code == 200
     assert response.json == {"status": "UP"}
+
+def test_about():
+    client = app.test_client()
+    response = client.get("/about")
+    assert response.status_code == 200
+    assert b"DevOps Mastery Challenge" in response.data
+
+
+def test_version():
+    client = app.test_client()
+    response = client.get("/version")
+    assert response.status_code == 200
+    assert b"Application Version 1.0.0" in response.data
