@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "Welcome to DevOps Mastery Challenge!"
+    return "Welcome to DevOps Mastery Challenge - Main!"
 
 
 @app.route("/health")
